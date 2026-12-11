@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">Iann's 8-bit night city</title>
+  <desc id="desc">A little pixel adventurer explores a neon city while stars twinkle above.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#100d2b"/>
+      <stop offset="1" stop-color="#24134b"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#9b72ff" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="280" fill="url(#sky)"/>
+  <rect width="960" height="280" fill="url(#grid)"/>
+  <circle cx="780" cy="64" r="28" fill="#ffd166"/>
+  <rect x="767" y="51" width="8" height="8" fill="#fff1b8"/>
+  <g fill="#f7f0ff">
+    <rect x="86" y="46" width="5" height="5"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="233" y="81" width="5" height="5"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="408" y="39" width="5" height="5"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></rect>
+    <rect x="620" y="75" width="5" height="5"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect>
+    <rect x="887" y="118" width="5" height="5"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></rect>
+  </g>
+  <g fill="#30205f">
+    <path d="M0 204h88v-54h76v54h45v-82h96v82h53v-46h74v46h55v-70h112v70h52v-105h82v105h63v-62h88v62h76v76H0z"/>
+  </g>
+  <g fill="#ffd166">
+    <path d="M106 165h12v12h-12zm24 0h12v12h-12zm24 0h12v12h-12zm80-24h12v12h-12zm24 0h12v12h-12zm24 0h12v12h-12zm197 38h12v12h-12zm24 0h12v12h-12zm24 0h12v12h-12zm181-62h12v12h-12zm24 0h12v12h-12zm24 0h12v12h-12zm142 25h12v12h-12zm24 0h12v12h-12z" opacity=".8"/>
+  </g>
+  <path d="M0 230h960v50H0z" fill="#17102f"/>
+  <path d="M0 230h960" stroke="#7c5cff" stroke-width="3"/>
+  <g transform="translate(456 183)">
+    <animateTransform attributeName="transform" type="translate" values="456 183;456 178;456 183" dur="1s" repeatCount="indefinite"/>
+    <rect x="8" y="0" width="24" height="8" fill="#f7f0ff"/>
+    <rect x="0" y="8" width="40" height="24" fill="#ff6b6b"/>
+    <rect x="8" y="8" width="8" height="8" fill="#ffd166"/>
+    <rect x="24" y="8" width="8" height="8" fill="#ffd166"/>
+    <rect x="8" y="32" width="24" height="8" fill="#7c5cff"/>
+    <rect x="0" y="40" width="8" height="8" fill="#f7f0ff"/>
+    <rect x="32" y="40" width="8" height="8" fill="#f7f0ff"/>
+  </g>
+  <text x="24" y="260" fill="#cbbaff" font-family="monospace" font-size="14">WORLD 01</text>
+  <text x="826" y="260" fill="#cbbaff" font-family="monospace" font-size="14">★ 1UP</text>
+  <style>
+    @media (prefers-reduced-motion: reduce) { animate, animateTransform { display: none; } }
+  </style>
+</svg>
